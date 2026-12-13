@@ -1,0 +1,115 @@
+{
+  "phase1_corpus_running": true,
+  "apex90_window_recompression": "deferred while Phase 1 corpus process is running",
+  "note": "container_bytes includes dictionary or structural framing, not Apex90 coding",
+  "rows": [
+    {
+      "mode": "dictionary",
+      "original_bytes": 10485760,
+      "container_bytes": 8715315,
+      "sha256": "d5e2c006c355a7642322fa2a9febf761d676a780fff3801c7a9a39f89d87b49d",
+      "restored_sha256": "d5e2c006c355a7642322fa2a9febf761d676a780fff3801c7a9a39f89d87b49d",
+      "exact": true,
+      "deterministic": true,
+      "window": "200m",
+      "baseline_apex90_bytes": 2967844,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "structural",
+      "original_bytes": 10485760,
+      "container_bytes": 10591058,
+      "sha256": "d5e2c006c355a7642322fa2a9febf761d676a780fff3801c7a9a39f89d87b49d",
+      "restored_sha256": "d5e2c006c355a7642322fa2a9febf761d676a780fff3801c7a9a39f89d87b49d",
+      "exact": true,
+      "deterministic": true,
+      "window": "200m",
+      "baseline_apex90_bytes": 2967844,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "structural-dictionary",
+      "original_bytes": 10485760,
+      "container_bytes": 8817451,
+      "sha256": "d5e2c006c355a7642322fa2a9febf761d676a780fff3801c7a9a39f89d87b49d",
+      "restored_sha256": "d5e2c006c355a7642322fa2a9febf761d676a780fff3801c7a9a39f89d87b49d",
+      "exact": true,
+      "deterministic": true,
+      "window": "200m",
+      "baseline_apex90_bytes": 2967844,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "dictionary",
+      "original_bytes": 10485760,
+      "container_bytes": 8636388,
+      "sha256": "d7b2ce3d7442134025f89939ba978900bfd675b7fc39c1850343e46cce1f02f5",
+      "restored_sha256": "d7b2ce3d7442134025f89939ba978900bfd675b7fc39c1850343e46cce1f02f5",
+      "exact": true,
+      "deterministic": true,
+      "window": "500m",
+      "baseline_apex90_bytes": 1549963,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "structural",
+      "original_bytes": 10485760,
+      "container_bytes": 10568932,
+      "sha256": "d7b2ce3d7442134025f89939ba978900bfd675b7fc39c1850343e46cce1f02f5",
+      "restored_sha256": "d7b2ce3d7442134025f89939ba978900bfd675b7fc39c1850343e46cce1f02f5",
+      "exact": true,
+      "deterministic": true,
+      "window": "500m",
+      "baseline_apex90_bytes": 1549963,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "structural-dictionary",
+      "original_bytes": 10485760,
+      "container_bytes": 8641609,
+      "sha256": "d7b2ce3d7442134025f89939ba978900bfd675b7fc39c1850343e46cce1f02f5",
+      "restored_sha256": "d7b2ce3d7442134025f89939ba978900bfd675b7fc39c1850343e46cce1f02f5",
+      "exact": true,
+      "deterministic": true,
+      "window": "500m",
+      "baseline_apex90_bytes": 1549963,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "dictionary",
+      "original_bytes": 10485760,
+      "container_bytes": 8872659,
+      "sha256": "e64ce47ec7f0b898a58224772364138a54c49836f5e91767a315f940e6d13d29",
+      "restored_sha256": "e64ce47ec7f0b898a58224772364138a54c49836f5e91767a315f940e6d13d29",
+      "exact": true,
+      "deterministic": true,
+      "window": "900m",
+      "baseline_apex90_bytes": 2765873,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "structural",
+      "original_bytes": 10485760,
+      "container_bytes": 10595231,
+      "sha256": "e64ce47ec7f0b898a58224772364138a54c49836f5e91767a315f940e6d13d29",
+      "restored_sha256": "e64ce47ec7f0b898a58224772364138a54c49836f5e91767a315f940e6d13d29",
+      "exact": true,
+      "deterministic": true,
+      "window": "900m",
+      "baseline_apex90_bytes": 2765873,
+      "apex90_recompressed": false
+    },
+    {
+      "mode": "structural-dictionary",
+      "original_bytes": 10485760,
+      "container_bytes": 8962107,
+      "sha256": "e64ce47ec7f0b898a58224772364138a54c49836f5e91767a315f940e6d13d29",
+      "restored_sha256": "e64ce47ec7f0b898a58224772364138a54c49836f5e91767a315f940e6d13d29",
+      "exact": true,
+      "deterministic": true,
+      "window": "900m",
+      "baseline_apex90_bytes": 2765873,
+      "apex90_recompressed": false
+    }
+  ]
+}
