@@ -1,0 +1,15 @@
+{
+  "corpus": "data/train-90m.bin",
+  "corpus_bytes": 90000000,
+  "corpus_sha256": "f8978bd9ca51fbea387d5145d310652ab39904bcbc8ab2647932c8c2e0539e64",
+  "weights_bytes": 17206,
+  "weights_sha256": "0f8d0a1b925cbbf018bd2fd1daf68695192747a1329b9f15e4a7ea192e6eee05",
+  "parameters": 17200,
+  "steps": 25000,
+  "batch": 256,
+  "seed": 20261212,
+  "stride": 4,
+  "gate": 85,
+  "training_loss_bpb": 3.7496665359443595,
+  "warning": "Approximate QAT training loss is not native coding performance; verify held-out data."
+}
